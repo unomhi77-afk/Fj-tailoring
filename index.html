@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Dress Store</title>
+</head>
+<body>
+    <h1>Silk Party Dress</h1>
+    <p>Price: $50</p>
+    <button onclick="sendWhatsApp()">WhatsApp-ൽ വാങ്ങുക</button>
+
+    <script>
+        function sendWhatsApp() {
+            var phoneNumber = "9645404634"; // നിങ്ങളുടെ നമ്പർ ഇവിടെ നൽകുക
+            var message = "ഹലോ, എനിക്ക് ഈ ഡ്രസ്സ് വാങ്ങണം.";
+            var url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+            window.open(url, '_blank');
+        }
+    </script>
+</body>
+</html>
+
